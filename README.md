@@ -1,21 +1,23 @@
 # 从读懂榜单到独立评测 CAD 大模型
 
-**[开始第 01 课](lessons/01.md) · [提交作业与查看历史](https://github.com/HelinYoung/llm-cad-evaluation-course/issues/1) · [考核规则](assessment.md) · [实验材料](lab/)**
+**[开始第 01 课](lessons/01.md)　·　[在线练习](lab/README.md)　·　[考试目录](exams/README.md)　·　[交卷](https://github.com/HelinYoung/llm-cad-evaluation-course/issues/2)**
 
-第一天用 20 分钟。读第一课，遮住解析做自测，再到学习记录回答入门题。前四周无需编程。每周建议分两次学新课、一次做实验、一次闭卷复测。以掌握情况决定进度，可以跨周。
+先学习，再考试。每周从左到右读两课，在 [课后练习区](https://github.com/HelinYoung/llm-cad-evaluation-course/issues/1) 留下作业。学完后打开 A 卷，把答案贴到 [考试答题区](https://github.com/HelinYoung/llm-cad-evaluation-course/issues/2)。答案会作为评论留存。至少隔 7 天再做已达标周的 B 卷。[查看评分办法](assessment.md)
+
+讲义、试卷和答题都可在 GitHub 网页完成。动手运行 Python 和量测 STEP 需要本地工具。定期批改结果在原 Codex 对话查看。
 
 ## 八周路线
 
-周次 | 第一课 | 第二课 | 本周交付
----|---|---|---
-1 | [01 看懂排行榜的分数](lessons/01.md) | [02 让比较只改变一个变量](lessons/02.md) | 两张读榜卡和实验协议
-2 | [03 把主观要求写成评分细则](lessons/03.md) | [04 双盲对比和标注一致性](lessons/04.md) | 十份判分记录和分歧表
-3 | [05 从业务任务抽取题库](lessons/05.md) | [06 建立金标和封存测试集](lessons/06.md) | 出题矩阵和金标卡
-4 | [07 算对通过率和成本](lessons/07.md) | [08 识别小样本和误放风险](lessons/08.md) | 配对统计与误判分析
-5 | [09 用 Python 从原始数据复算](lessons/09.md) | [10 从手动测试到批量调用](lessons/10.md) | 可复跑的脚本和裁判校准表
-6 | [11 看懂 STEP、实体和通孔](lessons/11.md) | [12 验证评分器本身](lessons/12.md) | 四个实测件和一个新反例
-7 | [13 验证设计意图和参数联动](lessons/13.md) | [14 从工程图到家具案例](lessons/14.md) | 改参表与工程图澄清实验
-8 | [15 从错例提出可检验的改进](lessons/15.md) | [16 交付一次独立选型评测](lessons/16.md) | 选型报告与复现演示
+周次 | 第一课 | 第二课 | 本周交付 | 周测
+---|---|---|---|---
+1 | [01 看懂排行榜的分数](lessons/01.md) | [02 让比较只改变一个变量](lessons/02.md) | 两张读榜卡和实验协议 | [学完去考试](exams/01A.md)
+2 | [03 把主观要求写成评分细则](lessons/03.md) | [04 双盲对比和标注一致性](lessons/04.md) | 十份判分记录和分歧表 | [学完去考试](exams/02A.md)
+3 | [05 从业务任务抽取题库](lessons/05.md) | [06 建立金标和封存测试集](lessons/06.md) | 出题矩阵和金标卡 | [学完去考试](exams/03A.md)
+4 | [07 算对通过率和成本](lessons/07.md) | [08 识别小样本和误放风险](lessons/08.md) | 配对统计与误判分析 | [学完去考试](exams/04A.md)
+5 | [09 用 Python 从原始数据复算](lessons/09.md) | [10 从手动测试到批量调用](lessons/10.md) | 可复跑的脚本和裁判校准表 | [学完去考试](exams/05A.md)
+6 | [11 看懂 STEP、实体和通孔](lessons/11.md) | [12 验证评分器本身](lessons/12.md) | 四个实测件和一个新反例 | [学完去考试](exams/06A.md)
+7 | [13 验证设计意图和参数联动](lessons/13.md) | [14 从工程图到家具案例](lessons/14.md) | 改参表与工程图澄清实验 | [学完去考试](exams/07A.md)
+8 | [15 从错例提出可检验的改进](lessons/15.md) | [16 交付一次独立选型评测](lessons/16.md) | 选型报告与复现演示 | [学完去考试](exams/08A.md)
 
 ## 怎么做实验
 
